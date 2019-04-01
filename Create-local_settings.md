@@ -1,0 +1,2 @@
+There is a file named "local_settings.example.py" in "capsulefyweb" folder.
+If you want to create a local_settings file, copy this file and paste it in the same folder. This new file must be named "local_settings.py". The configuration written in this file will override the configuration in "settings.py" and will not be committed because it is established on ".gitignore".
