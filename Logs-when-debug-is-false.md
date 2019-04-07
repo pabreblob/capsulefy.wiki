@@ -34,4 +34,5 @@ LOGGING = {
 }
 ```
 and it will create a log file in the root of the project.
+
 WARNING: This file will be getting bigger all the time, so when you have already fixed the problem, we recommend to erase this configuration.  
